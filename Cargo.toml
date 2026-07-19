@@ -1,0 +1,17 @@
+[package]
+name = "hexd-viewer"
+version = "0.1.0"
+edition = "2021"
+authors = ["ilmeldc"]
+license = "MIT"
+description = "Hex dump viewer with offsets and an ASCII gutter"
+
+[lib]
+name = "hexd"
+path = "src/lib.rs"
+
+[[bin]]
+name = "hexd"
+path = "src/main.rs"
+
+[dependencies]
